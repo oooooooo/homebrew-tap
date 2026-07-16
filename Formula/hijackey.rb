@@ -3,8 +3,8 @@ class Hijackey < Formula
   homepage "https://github.com/oooooooo/hijackey"
   url "https://github.com/oooooooo/hijackey.git",
       using:    :git,
-      tag:      "v0.1.7",
-      revision: "318098e64ce121427887c6a9db6d1bc981719614"
+      tag:      "v0.1.8",
+      revision: "d513428a046b534d0e94fa9f29e94a73c32be2f1"
   license "MIT"
 
   depends_on "go" => :build
