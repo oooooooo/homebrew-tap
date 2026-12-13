@@ -8,4 +8,5 @@ brew install oooooooo/tap/<formula>
 
 ## Formulas
 
+- [csvless](https://github.com/oooooooo/csvless) — `brew install oooooooo/tap/csvless`
 - [hijackey](https://github.com/oooooooo/hijackey) — `brew install oooooooo/tap/hijackey`
