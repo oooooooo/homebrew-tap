@@ -3,8 +3,8 @@ class Csvless < Formula
   homepage "https://github.com/oooooooo/csvless"
   url "https://github.com/oooooooo/csvless.git",
       using:    :git,
-      tag:      "v0.18.31",
-      revision: "0d8a482271b9fecd34d4c3ea9ff4b46b0f56a693"
+      tag:      "v0.18.32",
+      revision: "c23f90103cc80df937964d28bfc9e6b0b80b4baf"
   license "MIT"
 
   depends_on "go" => :build
